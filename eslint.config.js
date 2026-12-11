@@ -5,7 +5,7 @@ import reactRefresh from 'eslint-plugin-react-refresh'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  globalIgnores(['dist', 'public/rubiks-cube/cube.js', 'public/rubiks-cube/three-r95.js']),
   {
     files: ['**/*.{js,jsx}'],
     extends: [

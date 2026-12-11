@@ -1,4 +1,10 @@
 ﻿export const iconMap = {
+  cube: {
+    paths: [
+      { d: "M12 3 21 8v8l-9 5-9-5V8z" },
+      { d: "m3 8 9 5 9-5M12 13v8M7.5 5.5l9 5v8M7.5 18.5v-8l9-5M3 12l9 5 9-5" },
+    ],
+  },
   wallet: {
     rects: [{ x: 3, y: 6, width: 18, height: 12, rx: 3 }],
     paths: [{ d: "M15 10h6" }],

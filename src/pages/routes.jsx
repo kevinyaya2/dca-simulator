@@ -23,6 +23,7 @@ const PocketSiege = lazy(() => import("./PocketSiege"));
 const KevinLifeRPG = lazy(() => import("./KevinLifeRPG"));
 const Stock = lazy(() => import("./Stock"));
 const ChromaOps = lazy(() => import("./ChromaOps"));
+const RubiksCube = lazy(() => import("./RubiksCube"));
 
 const routes = [
   { path: "/", element: <Home />, title: "Home" },
@@ -48,6 +49,7 @@ const routes = [
   { path: "/kevin-life", element: <KevinLifeRPG />, title: "Kevin Life RPG" },
   { path: "/stock", element: <Stock />, title: "Taiwan Stocks" },
   { path: "/chroma-ops", element: <ChromaOps />, title: "CHROMA OPS" },
+  { path: "/rubiks-cube", element: <RubiksCube />, title: "魔術方塊" },
 ];
 
 export default routes;
